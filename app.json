@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "InvestmentsApp",
+    "slug": "InvestmentsApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hxr69.InvestmentsApp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.hxr69.InvestmentsApp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "lang": "en",
+      "display": "standalone",
+      "themeColor": "#1A1A24",
+      "backgroundColor": "#1A1A24",
+      "description": "Personal Investment Tracker"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5443c1b7-07f7-4fa8-8ff9-d8b9307c713a"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# node_modules
+node_modules/
+
+# expo
+.expo/
+dist/
+web-build/
+
+# Native folders (Expo handles these automatically)
+ios/
+android/
+
+# env files (Secrets)
+.env
+.env.local
